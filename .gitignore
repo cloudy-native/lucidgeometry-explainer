@@ -1,0 +1,36 @@
+# macOS
+.DS_Store
+
+# Secrets
+.env
+.env.*
+
+# Media (rendered clips, cuts, narration) — kept on disk, not in git
+*.mp4
+*.mov
+*.m4v
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.aif
+*.aiff
+*.flac
+*.trec
+*.psd
+
+# HDRI environment maps (large, re-downloadable)
+*.hdr
+*.exr
+
+# Generated caption/card images (rebuilt by cards.mjs / caps.mjs)
+visuals/cuts/main_build/png/
+visuals/cuts/short1_build/cap*.png
+
+# Tooling
+node_modules/
+__pycache__/
+*.pyc
+*.log
+.claude/settings.local.json

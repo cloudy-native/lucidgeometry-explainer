@@ -1,0 +1,397 @@
+[
+ {
+  "clip": "01_cold_open",
+  "caps": [
+   [
+    0.5,
+    "A handful of integers: lengths, fractions, axis letters."
+   ],
+   [
+    6,
+    "No mesh file, no sculpting. Everything is derived, every frame, in your browser."
+   ]
+  ]
+ },
+ {
+  "card": [
+   "Lucid Geometry",
+   "Spirograph in 3D, from math to pixels"
+  ]
+ },
+ {
+  "card": [
+   "1",
+   "The idea"
+  ]
+ },
+ {
+  "clip": "02_spirograph",
+  "caps": [
+   [
+    0.5,
+    "Spirograph turns tooth counts and hole positions into a continuous curve."
+   ],
+   [
+    15.5,
+    "Gears become rotating vectors: 5 @ 1 + 2.2 @ −5/3."
+   ]
+  ]
+ },
+ {
+  "clip": "02b_matchcut_tube",
+  "caps": [
+   [
+    0.5,
+    "Paper becomes R³."
+   ]
+  ]
+ },
+ {
+  "card": [
+   "2",
+   "The model: a sum of spinning arms"
+  ]
+ },
+ {
+  "clip": "03_arms_sum",
+  "caps": [
+   [
+    0.5,
+    "Each segment has a length, a rational speed n/d, and an axis: X, Y or Z."
+   ],
+   [
+    7.5,
+    "The traced point is the vector sum of all the arms."
+   ],
+   [
+    13,
+    "Z arms start on +X, X arms on +Y, Y arms on +Z."
+   ]
+  ]
+ },
+ {
+  "clip": "04_commute_sign",
+  "caps": [
+   [
+    0.5,
+    "Addition commutes, so segment order doesn't matter."
+   ],
+   [
+    11,
+    "A negative length is the same arm with a phase offset of π."
+   ],
+   [
+    16,
+    "With two arms, that's a rigid rotation of the whole curve (here π/7)."
+   ]
+  ]
+ },
+ {
+  "card": [
+   "3",
+   "Same axis = complex plane"
+  ]
+ },
+ {
+  "clip": "05_families",
+  "caps": [
+   [
+    0.5,
+    "All arms on Z: the plane becomes ℂ, the curve a sum of complex exponentials."
+   ],
+   [
+    7,
+    "Same signs roll outside (epitrochoid). Opposite signs roll inside (hypotrochoid)."
+   ],
+   [
+    12,
+    "Exact cusps need L₂ = L₁ / |b|. Other ratios give rounded or looped versions."
+   ]
+  ]
+ },
+ {
+  "clip": "07_seven_lobes",
+  "caps": [
+   [
+    0.5,
+    "Integer speeds a and b give |a − b|-fold symmetry."
+   ],
+   [
+    8.5,
+    "Speeds 1 and −6 give seven lobes, not six."
+   ],
+   [
+    15.5,
+    "Shift t by 2π/7: both terms gain the same phase, so the curve rotates onto itself."
+   ]
+  ]
+ },
+ {
+  "card": [
+   "4",
+   "Closure: why it always loops"
+  ]
+ },
+ {
+  "clip": "08_gcd_reduce",
+  "caps": [
+   [
+    0.5,
+    "generatePathPoints reduces every ratio by its GCD first."
+   ],
+   [
+    5,
+    "An arm at reduced n/d is home after 2π·d/|n|, which always divides 2π·d."
+   ]
+  ]
+ },
+ {
+  "clip": "10_lcm_clock",
+  "caps": [
+   [
+    0.5,
+    "At T = 2π · lcm(d₁ … dₙ), every arm has completed whole turns."
+   ],
+   [
+    10,
+    "A finite Fourier series on a circle: closed by construction."
+   ]
+  ]
+ },
+ {
+  "clip": "09_closure_split",
+  "caps": [
+   [
+    0.5,
+    "The cost: the period grows with the LCM."
+   ],
+   [
+    8,
+    "LCM 3 closes at 6π. Add an arm at 2/7: LCM 21, closes at 42π."
+   ]
+  ]
+ },
+ {
+  "clip": "11_point_budget",
+  "caps": [
+   [
+    0.5,
+    "Two hard caps: LCM ≤ 512 and points ≤ 5,000."
+   ],
+   [
+    4,
+    "At 500 samples per radian, LCM 2 already hits the cap. The cap is the normal case."
+   ],
+   [
+    16,
+    "Past LCM 512, closure isn't guaranteed: the code warns, then welds the loop shut."
+   ]
+  ]
+ },
+ {
+  "card": [
+   "5",
+   "Going 3D"
+  ]
+ },
+ {
+  "clip": "12_lift_to_3d",
+  "caps": [
+   [
+    0.5,
+    "Now mix axes."
+   ],
+   [
+    4,
+    "One X-axis arm lifts the curve out of the plane."
+   ]
+  ]
+ },
+ {
+  "clip": "13_three_planes",
+  "caps": [
+   [
+    0.5,
+    "Z arms sweep XY. X arms sweep YZ. Y arms sweep ZX."
+   ],
+   [
+    9,
+    "The 3D curve is the sum of three planar curves in orthogonal planes."
+   ],
+   [
+    16,
+    "Each coordinate is a trig polynomial: the Lissajous and Fourier-knot family."
+   ]
+  ]
+ },
+ {
+  "clip": "14_randomize",
+  "caps": [
+   [
+    0.5,
+    "Randomize: three segments, every axis used at least once."
+   ],
+   [
+    5,
+    "No zero numerators. No duplicate reduced ratios."
+   ],
+   [
+    9.5,
+    "Here: low-LCM rolls, each in a different material and HDRI."
+   ]
+  ]
+ },
+ {
+  "card": [
+   "6",
+   "A note on quaternions"
+  ]
+ },
+ {
+  "clip": "15_quaternion",
+  "caps": [
+   [
+    0.5,
+    "Each arm is rotated with setFromAxisAngle + applyQuaternion."
+   ],
+   [
+    6,
+    "One fixed axis per arm: no composed Euler angles, so no gimbal lock."
+   ],
+   [
+    12,
+    "It reduces to (L cos θ, L sin θ) in one plane. The quaternion is an API convenience."
+   ]
+  ]
+ },
+ {
+  "card": [
+   "7",
+   "From points to a surface"
+  ]
+ },
+ {
+  "clip": "16_points_to_tube",
+  "caps": [
+   [
+    0.5,
+    "Points → closed CatmullRomCurve3 → TubeGeometry → physical material."
+   ],
+   [
+    8,
+    "2N tubular × 8 radial segments, scaled so the largest dimension is 10 units."
+   ],
+   [
+    14,
+    "Radius = thickness / scale, so the slider means the same for every shape."
+   ]
+  ]
+ },
+ {
+  "clip": "17_materials",
+  "caps": [
+   [
+    0.5,
+    "MeshPhysicalMaterial. Metals: metalness 1 (Mirror: roughness 0)."
+   ],
+   [
+    7.2,
+    "Gems: transmission with a real IOR. Ruby and Sapphire 1.77."
+   ]
+  ]
+ },
+ {
+  "clip": "23_backgrounds",
+  "caps": [
+   [
+    0.5,
+    "The HDRI is both background and light: 55 to pick from."
+   ],
+   [
+    7.5,
+    "Space, sunset, indoor: same silver tube, different world."
+   ]
+  ]
+ },
+ {
+  "card": [
+   "8",
+   "Animation: the LFO"
+  ]
+ },
+ {
+  "clip": "18_lfo",
+  "caps": [
+   [
+    0.5,
+    "Every random segment gets an LFO on its length: 0 to 2L₀, period 30–50 s."
+   ],
+   [
+    8,
+    "Each frame: regenerate up to 5,000 points, refit the spline, rebuild the tube."
+   ],
+   [
+    14,
+    "Next step: move P(t) into a vertex shader. It's closed form."
+   ]
+  ]
+ },
+ {
+  "card": [
+   "9",
+   "State and sharing"
+  ]
+ },
+ {
+  "clip": "19_share_url",
+  "caps": [
+   [
+    0.5,
+    "There's no backend."
+   ],
+   [
+    7,
+    "Share serializes state to JSON, base64-encodes it, and puts it in ?config=."
+   ]
+  ]
+ },
+ {
+  "card": [
+   "10",
+   "Shipping it"
+  ]
+ },
+ {
+  "clip": "20_architecture",
+  "caps": [
+   [
+    0.5,
+    "Astro static pages. The 3D app is a client-only React island."
+   ],
+   [
+    9,
+    "CDK provisions S3, CloudFront, ACM and Route 53. deploy.sh syncs files and invalidates."
+   ]
+  ]
+ },
+ {
+  "clip": "22_close_pullback",
+  "caps": [
+   [
+    0.5,
+    "Rational speeds → closure. LCM → period. |a − b| → symmetry. Orthogonal planes → 3D."
+   ],
+   [
+    7,
+    "Open source, MIT licensed. Go break it."
+   ]
+  ]
+ },
+ {
+  "card": [
+   "lucidgeometry.com",
+   "github.com/cloudy-native/lucidgeometry.com"
+  ],
+  "end": true
+ }
+]

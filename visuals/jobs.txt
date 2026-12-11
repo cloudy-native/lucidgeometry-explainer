@@ -1,0 +1,36 @@
+01_cold_open --out clips/main/01_cold_open.mp4
+01_cold_open --q mode=topTilt&mats=silver&notag&d=9&thick=0.06&segs=[{"length":5,"speed":{"num":1,"den":1},"axis":"z"},{"length":2.2,"speed":{"num":-5,"den":3},"axis":"z"}] --out clips/main/02b_matchcut_tube.mp4
+02_spirograph --out clips/main/02_spirograph.mp4
+04_commute_sign --out clips/main/04_commute_sign.mp4
+05_families --out clips/main/05_families.mp4
+07_seven_lobes --out clips/main/07_seven_lobes.mp4
+08_gcd_reduce --out clips/main/08_gcd_reduce.mp4
+09_closure_split --out clips/main/09_closure_split.mp4
+10_lcm_clock --out clips/main/10_lcm_clock.mp4
+11_point_budget --out clips/main/11_point_budget.mp4
+12_lift_to_3d --out clips/main/12_lift_to_3d.mp4
+13_three_planes --out clips/main/13_three_planes.mp4
+14_randomize --out clips/main/14_randomize.mp4
+15_quaternion --out clips/main/15_quaternion.mp4
+16_points_to_tube --out clips/main/16_points_to_tube.mp4
+17_materials --out clips/main/17_materials.mp4
+23_backgrounds --out clips/main/23_backgrounds.mp4
+18_lfo --out clips/main/18_lfo.mp4
+19_share_url --out clips/main/19_share_url.mp4
+20_architecture --out clips/main/20_architecture.mp4
+01_cold_open --q mode=live&mats=mirror&thick=0.1&d=12&segs=[{"length":10,"speed":{"num":-1,"den":6},"axis":"z","lfoPeriod":36000,"lfoPhase":0.0},{"length":6,"speed":{"num":2,"den":3},"axis":"y","lfoPeriod":31000,"lfoPhase":1.6},{"length":4,"speed":{"num":4,"den":3},"axis":"x","lfoPeriod":30000,"lfoPhase":3.1},{"length":2,"speed":{"num":-5,"den":4},"axis":"x","lfoPeriod":41000,"lfoPhase":4.7}] --out clips/main/22_close_pullback.mp4
+01_cold_open --v --q mode=orbit&mats=silver&notag&d=5&grow=0.985 --out clips/shorts/s1_01_hook_almost_closed.mp4
+03_arms_sum --v --out clips/shorts/s1_02_arms_sum.mp4
+08_gcd_reduce --v --out clips/shorts/s1_03_gcd_reduce.mp4
+10_lcm_clock --v --out clips/shorts/s1_04_lcm_clock.mp4
+11_point_budget --v --out clips/shorts/s1_05_point_budget.mp4
+01_cold_open --v --q mode=orbit&mats=silver&d=6&grow=1 --out clips/shorts/s1_06_snap_closed.mp4
+07_seven_lobes --v --out clips/shorts/s2_01_seven_lobes.mp4
+05_families --v --out clips/shorts/s2_02_families.mp4
+12_lift_to_3d --v --out clips/shorts/s2_03_lift_to_3d.mp4
+01_cold_open --v --q mode=orbit&mats=silver&thick=0.25&notag&d=6 --out clips/shorts/s3_01_silver_nebula.mp4
+21_stack_layers --v --out clips/shorts/s3_02_stack_layers.mp4
+16_points_to_tube --v --out clips/shorts/s3_03_points_to_tube.mp4
+17_materials --v --q mats=silver,ruby,gold&each=3 --out clips/shorts/s3_04_materials.mp4
+19_share_url --v --out clips/shorts/s3_05_share_url.mp4
+20_architecture --v --out clips/shorts/s3_06_architecture.mp4
